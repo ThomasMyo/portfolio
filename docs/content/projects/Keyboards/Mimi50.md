@@ -11,6 +11,6 @@ order: 2
 
 14U HHKB 50% that preserves the symmetrical beauty of fullsize Tsangan HHKB boards.
 
-![Mimi50](/images/Mimi50.png)
+
 
 ![Mimi50 with its case](/images/mimi50-render.jpg)

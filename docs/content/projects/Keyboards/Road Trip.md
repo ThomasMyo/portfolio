@@ -11,4 +11,4 @@ order: 3
 
 <!-- Add the layout, case material, mounting style and what the client asked for. -->
 
-![Road Trip](</images/Road Trip.png>)
+

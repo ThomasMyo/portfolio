@@ -3,7 +3,7 @@
 title: Aline
 category: personal
 # year: 2025              # set to the year it was built
-summary: Custom keyboard design.
+summary: 40% Alice using ttocyobitna-based 40% layout 
 image: /images/Aline.png
 # tools: [SolidWorks, Blender]
 order: 1
@@ -11,7 +11,7 @@ order: 1
 
 <!-- Add the layout, case material, mounting style and what the client asked for. -->
 
-![Aline](/images/Aline.png)
+
 
 ![Aline, second view](/images/Aline2.png)
 

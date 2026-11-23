@@ -25,6 +25,19 @@
                                               "order":  1000,
                                               "file":  "content/projects/Cummins/DATAQ automated test stand.md",
                                               "hasBody":  true
+                                          },
+                                          {
+                                              "id":  "solenoid-response-time-sweep",
+                                              "path":  "cummins/solenoid-response-time-sweep",
+                                              "title":  "Solenoid Response Time Sweep",
+                                              "category":  "code",
+                                              "year":  2026,
+                                              "summary":  "Perform automated comprehensive data analysis of all sweep conditions",
+                                              "image":  "images/SolenoidSweep2.png",
+                                              "outcome":  "Time from testing to presentation was cut down by half",
+                                              "order":  1000,
+                                              "file":  "content/projects/Cummins/Solenoid Response Time Sweep.md",
+                                              "hasBody":  true
                                           }
                                       ]
                      },
@@ -123,7 +136,7 @@
                                               "path":  "keyboards/aline",
                                               "title":  "Aline",
                                               "category":  "personal",
-                                              "summary":  "Custom keyboard design.",
+                                              "summary":  "40% Alice using ttocyobitna-based 40% layout",
                                               "image":  "images/Aline.png",
                                               "order":  1,
                                               "file":  "content/projects/Keyboards/Aline.md",
