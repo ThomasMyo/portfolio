@@ -1,12 +1,12 @@
-# netDesk
+# portfolio
 
 Portfolio of mechanical engineering work: design, personal projects and code.
-Live at https://thomasmyo.github.io/netDesk/
+Live at https://thomasmyo.github.io/portfolio/
 
 ## Layout
 
 ```
-netDesk/
+portfolio/
 ├── docs/                          ← THE WEBSITE (published to GitHub Pages)
 │   ├── index.html                 ← home page: intro, Work grid, About, Contact
 │   ├── project.html               ← one page that shows any project's write-up
