@@ -40,6 +40,11 @@ nav a:hover { color: var(--text); }
 .hero { padding: 96px 20px 72px; }
 .eyebrow { font-family: var(--font-mono); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
 h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; font-weight: 600; margin: 0 0 20px; max-width: 18ch; }
+.hero h1 { max-width: none; }
+.hero h1 span { display: block; }
+@media (min-width: 560px) {
+  .hero h1 span { white-space: nowrap; }
+}
 .lede { font-size: 19px; color: var(--muted); max-width: 56ch; margin: 0 0 32px; }
 .hero-links { display: flex; gap: 12px; flex-wrap: wrap; }
 
@@ -119,6 +124,12 @@ h2 { font-size: 26px; font-weight: 600; margin: 0 0 20px; }
 /* About */
 .about-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 40px; }
 .about-grid p { margin-top: 0; }
+.about-grid .about-quote {
+  text-align: center; font-style: italic; font-size: 19px; color: var(--muted);
+  max-width: 46ch; margin: 4px auto 28px;
+}
+.about-quote::before { content: "\201C"; color: var(--accent); }
+.about-quote::after { content: "\201D"; color: var(--accent); }
 .skills, .meta { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; }
 .skills dt, .meta dt { font-family: var(--font-mono); font-size: 13px; color: var(--muted); padding-top: 2px; }
 .skills dd, .meta dd { margin: 0; }
