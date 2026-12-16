@@ -67,9 +67,26 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   display: flex; gap: 2px; flex-wrap: wrap;
   padding: 6px; margin: -6px;
   border: 0; background: transparent; cursor: pointer;
-  min-height: 40px; align-items: center;
+  min-height: 40px; align-items: center; position: relative;
 }
 .strip span, .greys span { width: 16px; height: 10px; display: block; }
+
+/* Swatch strip hint: hover runs a wave across the caps (stage 1),
+   it takes two clicks to open the picker, and the caps stay pressed while it is open. */
+.strip span { transition: transform .12s ease; }
+.strip:hover span, .strip:focus-visible span { animation: sw-wave .5s ease both; }
+.strip span:nth-child(2)  { animation-delay: .03s; }
+.strip span:nth-child(3)  { animation-delay: .06s; }
+.strip span:nth-child(4)  { animation-delay: .09s; }
+.strip span:nth-child(5)  { animation-delay: .12s; }
+.strip span:nth-child(6)  { animation-delay: .15s; }
+.strip span:nth-child(7)  { animation-delay: .18s; }
+.strip span:nth-child(8)  { animation-delay: .21s; }
+.strip span:nth-child(9)  { animation-delay: .24s; }
+.strip span:nth-child(10) { animation-delay: .27s; }
+.strip span:nth-child(n+11) { animation-delay: .30s; }
+@keyframes sw-wave { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-3px); } }
+.strip[aria-expanded="true"] span { animation: none; transform: translateY(2px); box-shadow: inset 0 -2px 0 rgba(0,0,0,.18); }
 .greys { display: flex; gap: 2px; }
 
 /* ── Hardware keys ─────────────────────────────────── */
@@ -311,5 +328,7 @@ a.kid:hover { background: #f1f1ec; color: var(--ink); }
 
 @media (prefers-reduced-motion: reduce) {
   .navkey, .card { transition: none; }
+  .strip span { animation: none !important; transition: none; }
+  .strip[aria-expanded="true"] span { transform: none; }
   .navkey[aria-current="page"], .sets .navkey[aria-pressed="true"] { transform: none; }
 }

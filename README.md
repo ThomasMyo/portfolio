@@ -81,7 +81,7 @@ A second design of the site, in the style of an industrial supply catalog. It li
   Without `photo:` lines, the page uses the `image:` tag as its only photo.
 - **Placing pins:** open `/catalog/?annotate=1`, go to the project, choose **+ Annotate photo**, type the note and click the photo. **Copy notes** gives you `note:` lines to paste under that photo's `photo:` line. Pins you place are kept only in that browser until you paste them.
 - **Site-wide text** (profile, skills, footer, keycap colour sets): `docs/catalog/catalog.json`.
-- **Accent colours:** double-click the colour strip at the top right (or focus it and press Enter) to pick a keycap set. Each visitor's choice is remembered in their browser.
+- **Accent colours:** hover the colour strip at the top right and click it twice (or focus it and press Enter) to pick a keycap set. Each visitor's choice is remembered in their browser.
 
 ## Previewing locally
 

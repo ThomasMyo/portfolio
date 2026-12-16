@@ -500,7 +500,17 @@
     document.querySelector('.greys').innerHTML = GREYS.concat(['#e0e0e0', '#f4f4ef']).map(h => `<span style="background:${h}"></span>`).join('');
 
     const strip = $('strip');
-    strip.addEventListener('dblclick', togglePicker);
+    // Two-stage opening: the first click arms the strip, a second click within
+    // 2 s opens the picker. Closing takes one click. Keyboard opens directly.
+    let armTimer = 0;
+    const disarm = () => { clearTimeout(armTimer); strip.classList.remove('armed'); };
+    strip.addEventListener('click', e => {
+      if (e.detail === 0) return;                       // keyboard click: handled on keydown
+      if (st.picker || strip.classList.contains('armed')) { disarm(); togglePicker(); return; }
+      strip.classList.add('armed');
+      armTimer = setTimeout(disarm, 2000);
+    });
+    strip.addEventListener('mouseleave', () => { if (strip.classList.contains('armed')) armTimer = (clearTimeout(armTimer), setTimeout(disarm, 600)); });
     strip.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); togglePicker(); } });
     document.addEventListener('click', onClick);
     document.addEventListener('input', onInput);
