@@ -35,6 +35,11 @@ image: /images/SolenoidSweep2.png   # cover photo (card + page header)
 outcome: Time from testing to presentation was cut down by half
 # order: 1                  # lower numbers appear first (default: alphabetical by title)
 # draft: true               # hide this project (and anything inside it) from the site
+# photo: / note: lines are used by the catalog and drawing-set pages (see README).
+photo: /images/SolenoidSweep2.png | Solenoid response sweep, turn-off overlay | Overlay plot comparing solenoid turn-off events across spring variants
+note: 50, 7, Turn-off event overlay: baseline against spring variants at 20 V, 4 bar
+note: 86, 20, One trace per spring variant, plus current production
+note: 40, 58, Stacked channels from the automated sweep analysis
 ---
 
 

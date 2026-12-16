@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drawing set — Khoi Pham</title>
+  <meta name="description" content="Khoi Anh Pham, mechanical engineer: portfolio laid out as a released engineering drawing set.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="drawing-set.css">
+</head>
+<body>
+  <div class="page">
+    <div class="sheet" id="sheet">
+      <div class="zones" id="zones" aria-hidden="true"></div>
+
+      <div class="frame">
+        <header class="head" id="head">
+          <div class="brand-col">
+            <a class="brand" href="#/" aria-label="Drawing register, home">
+              <span id="logo"></span>
+              <span class="names">
+                <span class="wordmark" id="wordmark">khoi pham</span>
+                <span class="mono muted subline" id="subline">mechanical engineer · umass amherst</span>
+              </span>
+            </a>
+            <button type="button" class="qc" id="qc" aria-expanded="false" aria-controls="picker"
+              title="Click twice to change the finish">
+              <span class="qcgrid" id="qcgrid"></span>
+              <span class="mono qclabel" id="qclabel">QC</span>
+            </button>
+          </div>
+          <button type="button" class="rev" id="rev"></button>
+        </header>
+
+        <div class="body">
+          <nav class="navkeys" id="navkeys" aria-label="Drawing set sections"></nav>
+          <div class="crumbs" id="crumbs"></div>
+          <main id="view" class="view"><p class="muted">Loading the drawing set…</p></main>
+          <section class="picker" id="picker" aria-label="Finish: colours from a GMK keycap set" hidden></section>
+        </div>
+
+        <footer class="tblock" id="tblock"></footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- Markdown renderer for the write-ups (same version as the main site). -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="drawing-set.js"></script>
+</body>
+</html>

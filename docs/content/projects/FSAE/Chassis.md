@@ -9,6 +9,11 @@ summary: The team's first chassis, designed around driver ergonomics and suspens
 outcome: 18% lower ride height and more fuel capacity, with no loss of driver-size compatibility
 image: /images/fsae-chassis-drawing.jpg
 order: 1
+# photo: / note: lines are used by the catalog and drawing-set pages (see README).
+photo: /images/fsae-chassis-drawing.jpg | Chassis drawing, UMass Amherst FSAE | SolidWorks drawing of the UMass FSAE chassis with a tube cut list
+note: 16, 50, Cut list: every tube by part number, OD × wall and length
+note: 62, 45, Balloon callouts key each tube to the cut list
+note: 87, 89, Title block: Chromoly 4130, dimensions in inches, scale 1:4
 ---
 
 <!-- Started from the résumé. Expand each section, add photos (renders, FEA plots, the frame

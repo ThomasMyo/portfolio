@@ -74,6 +74,30 @@
                                               "summary":  "Interpreter and Front end configurator for DATAQ acquisition systems",
                                               "image":  "images/DataQ%20interface.png",
                                               "outcome":  "One general testing station can accomodate multiple configurations for different needs",
+                                              "photos":  [
+                                                             {
+                                                                 "src":  "images/DataQ%20interface.png",
+                                                                 "caption":  "Automatic data recorder, DATAQ configurator",
+                                                                 "alt":  "Configurator interface for a DATAQ DI-2108-P acquisition unit",
+                                                                 "notes":  [
+                                                                               {
+                                                                                   "x":  45,
+                                                                                   "y":  13,
+                                                                                   "label":  "Digital channels D0–D6, each set as in, out or rate"
+                                                                               },
+                                                                               {
+                                                                                   "x":  50,
+                                                                                   "y":  50,
+                                                                                   "label":  "DATAQ DI-2108-P acquisition unit"
+                                                                               },
+                                                                               {
+                                                                                   "x":  50,
+                                                                                   "y":  88,
+                                                                                   "label":  "Analog inputs CH1–CH8"
+                                                                               }
+                                                                           ]
+                                                             }
+                                                         ],
                                               "order":  1000,
                                               "file":  "content/projects/Cummins/DATAQ automated test stand.md",
                                               "hasBody":  true
@@ -87,6 +111,30 @@
                                               "summary":  "Perform automated comprehensive data analysis of all sweep conditions",
                                               "image":  "images/SolenoidSweep2.png",
                                               "outcome":  "Time from testing to presentation was cut down by half",
+                                              "photos":  [
+                                                             {
+                                                                 "src":  "images/SolenoidSweep2.png",
+                                                                 "caption":  "Solenoid response sweep, turn-off overlay",
+                                                                 "alt":  "Overlay plot comparing solenoid turn-off events across spring variants",
+                                                                 "notes":  [
+                                                                               {
+                                                                                   "x":  50,
+                                                                                   "y":  7,
+                                                                                   "label":  "Turn-off event overlay: baseline against spring variants at 20 V, 4 bar"
+                                                                               },
+                                                                               {
+                                                                                   "x":  86,
+                                                                                   "y":  20,
+                                                                                   "label":  "One trace per spring variant, plus current production"
+                                                                               },
+                                                                               {
+                                                                                   "x":  40,
+                                                                                   "y":  58,
+                                                                                   "label":  "Stacked channels from the automated sweep analysis"
+                                                                               }
+                                                                           ]
+                                                             }
+                                                         ],
                                               "order":  1000,
                                               "file":  "content/projects/Cummins/Solenoid Response Time Sweep.md",
                                               "hasBody":  true
@@ -163,6 +211,30 @@
                                                             "ANSYS"
                                                         ],
                                               "outcome":  "18% lower ride height and more fuel capacity, with no loss of driver-size compatibility",
+                                              "photos":  [
+                                                             {
+                                                                 "src":  "images/fsae-chassis-drawing.jpg",
+                                                                 "caption":  "Chassis drawing, UMass Amherst FSAE",
+                                                                 "alt":  "SolidWorks drawing of the UMass FSAE chassis with a tube cut list",
+                                                                 "notes":  [
+                                                                               {
+                                                                                   "x":  16,
+                                                                                   "y":  50,
+                                                                                   "label":  "Cut list: every tube by part number, OD × wall and length"
+                                                                               },
+                                                                               {
+                                                                                   "x":  62,
+                                                                                   "y":  45,
+                                                                                   "label":  "Balloon callouts key each tube to the cut list"
+                                                                               },
+                                                                               {
+                                                                                   "x":  87,
+                                                                                   "y":  89,
+                                                                                   "label":  "Title block: Chromoly 4130, dimensions in inches, scale 1:4"
+                                                                               }
+                                                                           ]
+                                                             }
+                                                         ],
                                               "order":  1,
                                               "file":  "content/projects/FSAE/Chassis.md",
                                               "hasBody":  true
@@ -319,6 +391,20 @@
                                               "category":  "personal",
                                               "summary":  "A 14U HHKB-style 50% that keeps the symmetry of a full-size Tsangan HHKB board.",
                                               "image":  "images/Mimi50.png",
+                                              "photos":  [
+                                                             {
+                                                                 "src":  "images/Mimi50.png",
+                                                                 "caption":  "Mimi50, render",
+                                                                 "alt":  "Render of the Mimi50 keyboard beside its case",
+                                                                 "notes":  [
+                                                                               {
+                                                                                   "x":  49,
+                                                                                   "y":  50,
+                                                                                   "label":  "Mimi50: 14U HHKB-style 50% layout"
+                                                                               }
+                                                                           ]
+                                                             }
+                                                         ],
                                               "order":  2,
                                               "file":  "content/projects/Keyboards/Mimi50.md",
                                               "hasBody":  true

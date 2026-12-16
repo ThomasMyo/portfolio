@@ -1,0 +1,556 @@
+{
+  "_note": "Site-wide settings for the drawing-set page. Projects, views and balloon notes come from the Markdown files through ../content/index.json (photo: and note: lines). GMK colours are screen approximations sampled from renders.",
+  "name": "Khoi Anh Pham",
+  "wordmark": "khoi pham",
+  "subline": "mechanical engineer · umass amherst",
+  "email": "anhkhoi1511@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/khoipham0315",
+  "cv": "../assets/cv.pdf",
+  "drawnBy": "KHOI ANH PHAM",
+  "school": [
+    "HONORS MECH. ENG.",
+    "UMASS AMHERST"
+  ],
+  "generalNotes": [
+    "ALL WORK SHOWN IS REAL AND DOCUMENTED.",
+    "DO NOT SCALE DRAWING.",
+    "BREAK ALL SHARP EDGES."
+  ],
+  "revisions": [
+    {
+      "rev": "A",
+      "text": "Chassis engineer, Minuteman FSAE",
+      "from": "SEP 2023",
+      "to": "APR 2024",
+      "opens": "fsae"
+    },
+    {
+      "rev": "B",
+      "text": "Chassis lead, Minuteman FSAE",
+      "from": "APR 2024",
+      "to": "APR 2025",
+      "opens": "fsae"
+    },
+    {
+      "rev": "C",
+      "text": "Chief engineer, Minuteman FSAE",
+      "from": "APR 2025",
+      "to": "SEP 2026",
+      "opens": "fsae"
+    },
+    {
+      "rev": "D",
+      "text": "Product engineer intern, Cummins",
+      "from": "MAY 2026",
+      "to": "SEP 2026",
+      "opens": "cummins"
+    }
+  ],
+  "profile": {
+    "tags": [
+      "MECHANICAL ENGINEER",
+      "UMASS AMHERST"
+    ],
+    "bio": [
+      "Mechanical engineer with a touch of software engineering, sprinkled with some electrical engineering. A graduating senior in Honors Mechanical Engineering at UMass Amherst, he helped lead Minuteman Racing's first car to competition as Chief Engineer.",
+      "Driven by anything that pushes design and engineering skills forward, from CAD modelling on the side to writing low-level code: a \"swiss army knife\" understanding of engineering on both the hardware and software side."
+    ]
+  },
+  "profileSkills": [
+    {
+      "k": "Education",
+      "v": "Honors Mechanical Engineering, University of Massachusetts Amherst (graduating senior)"
+    },
+    {
+      "k": "Leadership",
+      "v": "Chief Engineer, Minuteman Racing (UMass FSAE); now senior advisor"
+    },
+    {
+      "k": "CAD / CAE",
+      "v": "SolidWorks, Creo/Windchill, Fusion 360, Shapr3D, ANSYS FEA, KiCAD, Blender"
+    },
+    {
+      "k": "Manufacturing",
+      "v": "CNC mill and lathe, manual/hydraulic bend brake, waterjet and laser cutting, welding, 3D printing, manual and automated assembly"
+    },
+    {
+      "k": "Code / Analysis",
+      "v": "MATLAB, Python, C++, NWA Quality Analyst"
+    },
+    {
+      "k": "Tools",
+      "v": "Microsoft Office, LaTeX"
+    }
+  ],
+  "topics": [
+    "Full-time role",
+    "Internship",
+    "Project collaboration",
+    "Other"
+  ],
+  "finishes": [
+    {
+      "id": "stock",
+      "short": "Drafting",
+      "name": "Drafting stock",
+      "finish": "DRAFTING STOCK",
+      "by": "house colours",
+      "mark": "#d42a1e",
+      "btn": "#1a1a1a",
+      "mk": "#d42a1e",
+      "tag": "#ffffff",
+      "tagB": "#1a1a1a",
+      "dot": "#d42a1e",
+      "link": "#1f4fd1",
+      "press": "#f1f1ec",
+      "note": "Black linework with one red, used for the mark and for redline markup.",
+      "sw": [
+        {
+          "role": "Mark / redline",
+          "hex": "#d42a1e"
+        },
+        {
+          "role": "Linework",
+          "hex": "#1a1a1a"
+        },
+        {
+          "role": "Paper",
+          "hex": "#fdfdfb"
+        },
+        {
+          "role": "Link",
+          "hex": "#1f4fd1"
+        },
+        {
+          "role": "Pressed",
+          "hex": "#f1f1ec"
+        }
+      ]
+    },
+    {
+      "id": "birch",
+      "short": "Birch",
+      "name": "GMK Birch",
+      "finish": "GMK BIRCH",
+      "by": "designed by Break",
+      "mark": "#2a424d",
+      "btn": "#2a424d",
+      "mk": "#8d7965",
+      "tag": "#efe3d6",
+      "tagB": "#8d7965",
+      "dot": "#2a424d",
+      "link": "#2a424d",
+      "press": "#f4eee8",
+      "note": "Creamy alphas, woody modifiers, blue-green legends. Sampled from a vendor render.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#e3dad2"
+        },
+        {
+          "role": "Wood",
+          "hex": "#d7bda2"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#ac937b"
+        },
+        {
+          "role": "Walnut",
+          "hex": "#8d7965"
+        },
+        {
+          "role": "Legend",
+          "hex": "#2a424d"
+        }
+      ]
+    },
+    {
+      "id": "striker",
+      "short": "Striker",
+      "name": "GMK Striker",
+      "finish": "GMK STRIKER",
+      "by": "designed by Zambumon",
+      "mark": "#1f3c66",
+      "btn": "#1f3c66",
+      "mk": "#395686",
+      "tag": "#d6e0f0",
+      "tagB": "#395686",
+      "dot": "#395686",
+      "link": "#1f3c66",
+      "press": "#eef2f8",
+      "note": "Blues with white legends. Sampled from a Striker 2 vendor render.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#395686"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#1f3c66"
+        },
+        {
+          "role": "Deep",
+          "hex": "#0d2344"
+        },
+        {
+          "role": "Light",
+          "hex": "#7490bb"
+        },
+        {
+          "role": "Legend",
+          "hex": "#f4f4f4"
+        }
+      ]
+    },
+    {
+      "id": "modo",
+      "short": "Modo",
+      "name": "GMK Modern Dolch",
+      "finish": "GMK MODO",
+      "by": "designed by Janglad & G Bur",
+      "mark": "#b55760",
+      "btn": "#3a3a3e",
+      "mk": "#b55760",
+      "tag": "#d9e6e4",
+      "tagB": "#496b69",
+      "dot": "#b55760",
+      "link": "#496b69",
+      "press": "#f3f1f2",
+      "note": "Cool greys with red and teal accents. Sampled from vendor photos of Modo 2.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#bab0b4"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#797478"
+        },
+        {
+          "role": "Dark",
+          "hex": "#3a3a3e"
+        },
+        {
+          "role": "Red",
+          "hex": "#b55760"
+        },
+        {
+          "role": "Teal",
+          "hex": "#8ba8a5"
+        }
+      ]
+    },
+    {
+      "id": "muted",
+      "short": "Muted",
+      "name": "GMK Muted",
+      "finish": "GMK MUTED",
+      "by": "designed by jchan94",
+      "mark": "#676867",
+      "btn": "#676867",
+      "mk": "#3f8f99",
+      "tag": "#e3e3e1",
+      "tagB": "#808180",
+      "dot": "#8fc9d1",
+      "link": "#4b4c4b",
+      "press": "#f2f2f1",
+      "note": "White and grey base sampled from a render; the cyan and lavender accents are approximated from the accent kit, and the cyan is darkened for markup so it reads on paper.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#fefefe"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#a7a8a7"
+        },
+        {
+          "role": "Dark",
+          "hex": "#676867"
+        },
+        {
+          "role": "Cyan (approx.)",
+          "hex": "#8fc9d1"
+        },
+        {
+          "role": "Lavender (approx.)",
+          "hex": "#b9acd8"
+        }
+      ]
+    },
+    {
+      "id": "rainy",
+      "short": "Rainy Day",
+      "name": "GMK Rainy Day",
+      "finish": "GMK RAINY DAY",
+      "by": "designed by Owl",
+      "mark": "#3a434b",
+      "btn": "#3a434b",
+      "mk": "#4f7f82",
+      "tag": "#d7e6e7",
+      "tagB": "#5b5f61",
+      "dot": "#b7d0d1",
+      "link": "#3a434b",
+      "press": "#eef2f3",
+      "note": "Greys and charcoal with a pale teal accent, sampled from a community photo; the teal is darkened for markup so it reads on paper.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#a0a5a7"
+        },
+        {
+          "role": "Mid",
+          "hex": "#5b5f61"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#3a434b"
+        },
+        {
+          "role": "Dark",
+          "hex": "#272c31"
+        },
+        {
+          "role": "Accent",
+          "hex": "#b7d0d1"
+        }
+      ]
+    },
+    {
+      "id": "dandy",
+      "short": "Dandy",
+      "name": "GMK Dandy",
+      "finish": "GMK DANDY",
+      "by": "designed by Sourmk",
+      "mark": "#3d4e3a",
+      "btn": "#3d4e3a",
+      "mk": "#4a5a48",
+      "tag": "#e3e9df",
+      "tagB": "#4a5a48",
+      "dot": "#7c8b7a",
+      "link": "#3d4e3a",
+      "press": "#f0f2ee",
+      "note": "Sage greens with cream. Sampled from a Dandy R2 vendor render; cream lightened for screen.",
+      "sw": [
+        {
+          "role": "Cream",
+          "hex": "#dcd8cc"
+        },
+        {
+          "role": "Light",
+          "hex": "#c5c2b9"
+        },
+        {
+          "role": "Sage",
+          "hex": "#7c8b7a"
+        },
+        {
+          "role": "Moss",
+          "hex": "#4a5a48"
+        },
+        {
+          "role": "Deep",
+          "hex": "#3d4e3a"
+        }
+      ]
+    },
+    {
+      "id": "bingsu",
+      "short": "Bingsu",
+      "name": "GMK Bingsu",
+      "finish": "GMK BINGSU",
+      "by": "designed by Rise",
+      "mark": "#643b44",
+      "btn": "#643b44",
+      "mk": "#8a5468",
+      "tag": "#efe4e9",
+      "tagB": "#9b7385",
+      "dot": "#9b7385",
+      "link": "#643b44",
+      "press": "#f4eef1",
+      "note": "Dusty mauve alphas, dark plum modifiers and white accents. Sampled from a kit render of the original 2019 set (not R2).",
+      "sw": [
+        {
+          "role": "Mauve",
+          "hex": "#9b7385"
+        },
+        {
+          "role": "Plum",
+          "hex": "#62535c"
+        },
+        {
+          "role": "Dark",
+          "hex": "#4c4344"
+        },
+        {
+          "role": "Deep",
+          "hex": "#312424"
+        },
+        {
+          "role": "White",
+          "hex": "#f4f2f2"
+        }
+      ]
+    },
+    {
+      "id": "hallyu",
+      "short": "Hallyu",
+      "name": "GMK Hallyu",
+      "finish": "GMK HALLYU",
+      "by": "designed by Bidulomachin",
+      "mark": "#212136",
+      "btn": "#212136",
+      "mk": "#d25a4f",
+      "tag": "#fbedcf",
+      "tagB": "#c9952e",
+      "dot": "#ed8366",
+      "link": "#2f3a66",
+      "press": "#eeeff4",
+      "note": "Navy caps with legends fading from periwinkle through red and coral to yellow, plus Hangul. Sampled from a kit render.",
+      "sw": [
+        {
+          "role": "Navy",
+          "hex": "#212136"
+        },
+        {
+          "role": "Periwinkle",
+          "hex": "#778bb7"
+        },
+        {
+          "role": "Red",
+          "hex": "#d25a4f"
+        },
+        {
+          "role": "Coral",
+          "hex": "#ed8366"
+        },
+        {
+          "role": "Yellow",
+          "hex": "#ebc16a"
+        }
+      ]
+    },
+    {
+      "id": "tuzi",
+      "short": "Tuzi",
+      "name": "GMK Tuzi",
+      "finish": "GMK TUZI",
+      "by": "designed by SenseiJia",
+      "mark": "#3b3865",
+      "btn": "#3b3865",
+      "mk": "#83567c",
+      "tag": "#e6e5f0",
+      "tagB": "#8b89b4",
+      "dot": "#83567c",
+      "link": "#3b3865",
+      "press": "#f1f0f6",
+      "note": "Pale lavender alphas, lavender modifiers, deep purple legends and a berry accent. Sampled from a vendor render.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#dbdbe5"
+        },
+        {
+          "role": "Light",
+          "hex": "#b5b3c3"
+        },
+        {
+          "role": "Lavender",
+          "hex": "#8b89b4"
+        },
+        {
+          "role": "Legend",
+          "hex": "#3b3865"
+        },
+        {
+          "role": "Berry",
+          "hex": "#83567c"
+        }
+      ]
+    }
+  ],
+  "sheetFormats": {
+    "ANSI": {
+      "unit": "in",
+      "sizes": [
+        [
+          "A",
+          8.5,
+          11,
+          2,
+          2
+        ],
+        [
+          "B",
+          11,
+          17,
+          2,
+          4
+        ],
+        [
+          "C",
+          17,
+          22,
+          4,
+          4
+        ],
+        [
+          "D",
+          22,
+          34,
+          4,
+          8
+        ],
+        [
+          "E",
+          34,
+          44,
+          8,
+          8
+        ]
+      ]
+    },
+    "ISO": {
+      "unit": "mm",
+      "sizes": [
+        [
+          "A4",
+          210,
+          297,
+          4,
+          6
+        ],
+        [
+          "A3",
+          297,
+          420,
+          6,
+          8
+        ],
+        [
+          "A2",
+          420,
+          594,
+          8,
+          12
+        ],
+        [
+          "A1",
+          594,
+          841,
+          12,
+          16
+        ],
+        [
+          "A0",
+          841,
+          1189,
+          16,
+          24
+        ]
+      ]
+    },
+    "_columns": "name, short side, long side, zones along short side, zones along long side"
+  }
+}

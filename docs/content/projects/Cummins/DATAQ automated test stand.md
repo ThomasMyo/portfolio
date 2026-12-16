@@ -35,6 +35,11 @@ image: /images/DataQ interface.png   # cover photo (card + page header)
 outcome: One general testing station can accomodate multiple configurations for different needs
 # order: 1                  # lower numbers appear first (default: alphabetical by title)
 # draft: true               # hide this project (and anything inside it) from the site
+# photo: / note: lines are used by the catalog and drawing-set pages (see README).
+photo: /images/DataQ interface.png | Automatic data recorder, DATAQ configurator | Configurator interface for a DATAQ DI-2108-P acquisition unit
+note: 45, 13, Digital channels D0–D6, each set as in, out or rate
+note: 50, 50, DATAQ DI-2108-P acquisition unit
+note: 50, 88, Analog inputs CH1–CH8
 ---
 
 
