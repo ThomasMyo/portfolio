@@ -9,6 +9,58 @@
                          "summary":  "Product engineering internship focused on solenoid testing, automated test rigs and customer-facing results.",
                          "role":  "Product Engineer Intern (May – Sep 2026)",
                          "outcome":  "Automated test procedure cut solenoid testing time by 40%",
+                         "short":  "Cummins",
+                         "points":  [
+                                        "Devised and ran custom test procedures for current and pre-production solenoids, and presented the results to customers.",
+                                        "Built an automated test procedure for solenoid performance testing that cut testing time by 40%.",
+                                        "Fabricated custom hardware and software to automate several test rigs."
+                                    ],
+                         "photos":  [
+                                        {
+                                            "src":  "images/SolenoidSweep2.png",
+                                            "caption":  "Solenoid response sweep, turn-off overlay",
+                                            "alt":  "Overlay plot comparing solenoid turn-off events across spring variants",
+                                            "notes":  [
+                                                          {
+                                                              "x":  50,
+                                                              "y":  7,
+                                                              "label":  "Turn-off event overlay: baseline against spring variants at 20 V, 4 bar"
+                                                          },
+                                                          {
+                                                              "x":  86,
+                                                              "y":  20,
+                                                              "label":  "One trace per spring variant, plus current production"
+                                                          },
+                                                          {
+                                                              "x":  40,
+                                                              "y":  58,
+                                                              "label":  "Stacked channels from the automated sweep analysis"
+                                                          }
+                                                      ]
+                                        },
+                                        {
+                                            "src":  "images/DataQ%20interface.png",
+                                            "caption":  "Automatic data recorder, DATAQ configurator",
+                                            "alt":  "Configurator interface for a DATAQ DI-2108-P acquisition unit",
+                                            "notes":  [
+                                                          {
+                                                              "x":  45,
+                                                              "y":  13,
+                                                              "label":  "Digital channels D0–D6, each set as in, out or rate"
+                                                          },
+                                                          {
+                                                              "x":  50,
+                                                              "y":  50,
+                                                              "label":  "DATAQ DI-2108-P acquisition unit"
+                                                          },
+                                                          {
+                                                              "x":  50,
+                                                              "y":  88,
+                                                              "label":  "Analog inputs CH1–CH8"
+                                                          }
+                                                      ]
+                                        }
+                                    ],
                          "order":  1,
                          "file":  "content/projects/Cummins/index.md",
                          "hasBody":  true,
@@ -54,6 +106,45 @@
                                        "SolidWorks",
                                        "ANSYS"
                                    ],
+                         "outcome":  "Led the team\u0027s first car to its first competition",
+                         "short":  "Minuteman FSAE",
+                         "points":  [
+                                        "Chief Engineer (Apr 2025 – Sep 2026): co-led a 60-student club and coordinated the Chassis, Suspension, Powertrain, Aero and Electrical sub-teams.",
+                                        "Chassis Lead (Apr 2024 – Apr 2025): led a team of 6 designing and fabricating the chassis; mentored juniors in SolidWorks and ANSYS.",
+                                        "Chassis Engineer (Sep 2023 – Apr 2024): co-designed the team\u0027s first chassis."
+                                    ],
+                         "photos":  [
+                                        {
+                                            "src":  "images/fsae-design-review.jpg",
+                                            "caption":  "Design review in the team shop",
+                                            "alt":  "Minuteman Racing members at a design review in the team shop",
+                                            "notes":  [
+
+                                                      ]
+                                        },
+                                        {
+                                            "src":  "images/fsae-chassis-drawing.jpg",
+                                            "caption":  "Chassis drawing, UMass Amherst FSAE",
+                                            "alt":  "SolidWorks drawing of the UMass FSAE chassis with a tube cut list",
+                                            "notes":  [
+                                                          {
+                                                              "x":  16,
+                                                              "y":  50,
+                                                              "label":  "Cut list: every tube by part number, OD × wall and length"
+                                                          },
+                                                          {
+                                                              "x":  62,
+                                                              "y":  45,
+                                                              "label":  "Balloon callouts key each tube to the cut list"
+                                                          },
+                                                          {
+                                                              "x":  87,
+                                                              "y":  89,
+                                                              "label":  "Title block: Chromoly 4130, dimensions in inches, scale 1:4"
+                                                          }
+                                                      ]
+                                        }
+                                    ],
                          "order":  2,
                          "file":  "content/projects/FSAE/index.md",
                          "hasBody":  true,
@@ -92,6 +183,31 @@
                                        "3D printing"
                                    ],
                          "outcome":  "1st place for design documentation; 20% shorter print times",
+                         "short":  "ASME Drone",
+                         "points":  [
+                                        "Prototyped a test bed quickly from flat laser-cut parts, setting the design principles for later iterations.",
+                                        "Designed a 3D-printed body that maximised internal volume and modularity while cutting print time by 20%.",
+                                        "Built test fixtures for benchmarking drone performance."
+                                    ],
+                         "photos":  [
+                                        {
+                                            "src":  "images/drone-frame.jpg",
+                                            "caption":  "Drone frame, CAD render",
+                                            "alt":  "CAD render of the drone frame with a red centre plate",
+                                            "notes":  [
+                                                          {
+                                                              "x":  50,
+                                                              "y":  54,
+                                                              "label":  "Centre plate"
+                                                          },
+                                                          {
+                                                              "x":  86,
+                                                              "y":  52,
+                                                              "label":  "Arm end with mounting holes"
+                                                          }
+                                                      ]
+                                        }
+                                    ],
                          "order":  3,
                          "file":  "content/projects/ASME Drone.md",
                          "hasBody":  true
@@ -108,6 +224,40 @@
                          "tools":  [
                                        "CNC mill"
                                    ],
+                         "short":  "PCB Mount",
+                         "points":  [
+                                        "Led the group\u0027s CNC component, keeping parts compatible with the automatic assembly process.",
+                                        "Designed the standoff mount to need as few machining operations as possible, reducing manufacturing time."
+                                    ],
+                         "photos":  [
+                                        {
+                                            "src":  "images/pcb-mount-exploded.jpg",
+                                            "caption":  "Exploded view of the mount",
+                                            "alt":  "Exploded view of the standoff mount, mounting clip, dowel pin and clearance mount",
+                                            "notes":  [
+                                                          {
+                                                              "x":  46,
+                                                              "y":  17,
+                                                              "label":  "Dowel pin"
+                                                          },
+                                                          {
+                                                              "x":  43,
+                                                              "y":  45,
+                                                              "label":  "Standoff mount, CNC-machined"
+                                                          },
+                                                          {
+                                                              "x":  80,
+                                                              "y":  40,
+                                                              "label":  "Mounting clip"
+                                                          },
+                                                          {
+                                                              "x":  46,
+                                                              "y":  79,
+                                                              "label":  "Clearance mount"
+                                                          }
+                                                      ]
+                                        }
+                                    ],
                          "order":  4,
                          "file":  "content/projects/PCB Display Mount.md",
                          "hasBody":  true
@@ -127,6 +277,26 @@
                                        "CNC",
                                        "3D printing"
                                    ],
+                         "short":  "Keyboards",
+                         "points":  [
+                                        "Design and render custom keyboards in SolidWorks and Blender, tailored to each client\u0027s needs.",
+                                        "Prototype with CNC machining and 3D printing, accounting for machine operations and tolerances.",
+                                        "Assess manufacturing cost and quality control so each board meets the client\u0027s expectations."
+                                    ],
+                         "photos":  [
+                                        {
+                                            "src":  "images/Mimi50.png",
+                                            "caption":  "Mimi50, render",
+                                            "alt":  "Render of the Mimi50 keyboard beside its case",
+                                            "notes":  [
+                                                          {
+                                                              "x":  49,
+                                                              "y":  50,
+                                                              "label":  "Mimi50: 14U HHKB-style 50% layout"
+                                                          }
+                                                      ]
+                                        }
+                                    ],
                          "order":  5,
                          "file":  "content/projects/Keyboards/index.md",
                          "hasBody":  true,
@@ -176,6 +346,7 @@
                          "tools":  [
                                        "Matlab"
                                    ],
+                         "short":  "Beam Visualizer",
                          "order":  1000,
                          "file":  "content/projects/313 Beam Data.md",
                          "hasBody":  true

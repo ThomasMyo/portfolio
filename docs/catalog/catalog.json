@@ -1,0 +1,313 @@
+{
+  "_note": "Site-wide settings for the catalog page. Project content comes from the Markdown files in docs/content/projects (via content/index.json), not from here.",
+  "name": "Khoi Anh Pham",
+  "wordmark": "khoi pham",
+  "subline": "mechanical engineer · cat. no. 26",
+  "footer": "Catalog No. 26 · Khoi Anh Pham · Honors Mechanical Engineering, UMass Amherst",
+  "email": "anhkhoi1511@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/khoipham0315",
+  "cv": "../assets/cv.pdf",
+  "profile": {
+    "tags": [
+      "MECHANICAL ENGINEER",
+      "UMASS AMHERST"
+    ],
+    "bio": [
+      "Mechanical engineer with a touch of software engineering, sprinkled with some electrical engineering. A graduating senior in Honors Mechanical Engineering at UMass Amherst, he helped lead Minuteman FSAE's first car to its first competition as Chief Engineer and still serves the team as a senior advisor.",
+      "Driven by anything that pushes design and engineering skills forward, from CAD modelling on the side to writing low-level code: a \"swiss army knife\" understanding of engineering on both its tangible and intangible sides."
+    ]
+  },
+  "profileSkills": [
+    {
+      "k": "Education",
+      "v": "Honors Mechanical Engineering, University of Massachusetts Amherst (graduating senior)"
+    },
+    {
+      "k": "Leadership",
+      "v": "Chief Engineer, Minuteman Racing (UMass FSAE); now senior advisor"
+    },
+    {
+      "k": "CAD / CAE",
+      "v": "SolidWorks, Creo/Windchill, Fusion 360, Shapr3D, ANSYS FEA, KiCAD, Blender"
+    },
+    {
+      "k": "Manufacturing",
+      "v": "CNC mill and lathe, manual/hydraulic bend brake, waterjet and laser cutting, welding, 3D printing, manual and automated assembly"
+    },
+    {
+      "k": "Code / Analysis",
+      "v": "MATLAB, Python, C++, NWA Quality Analyst"
+    },
+    {
+      "k": "Tools",
+      "v": "Microsoft Office, LaTeX"
+    }
+  ],
+  "topics": [
+    "Full-time role",
+    "Internship",
+    "Project collaboration",
+    "Other"
+  ],
+  "keycapSets": [
+    {
+      "id": "stock",
+      "short": "Stock",
+      "name": "Catalog stock",
+      "by": "house colours",
+      "btn": "#1f6f43",
+      "tag": "#fff27a",
+      "tagB": "#9a8400",
+      "dot": "#d42a1e",
+      "link": "#1f4fd1",
+      "glow": "#46e07a",
+      "press": "#f1f1ec",
+      "note": "The catalog’s original accent colours.",
+      "sw": [
+        {
+          "role": "Button",
+          "hex": "#1f6f43"
+        },
+        {
+          "role": "Tag",
+          "hex": "#fff27a"
+        },
+        {
+          "role": "Indicator",
+          "hex": "#d42a1e"
+        },
+        {
+          "role": "Link",
+          "hex": "#1f4fd1"
+        },
+        {
+          "role": "Readout",
+          "hex": "#46e07a"
+        }
+      ]
+    },
+    {
+      "id": "birch",
+      "short": "Birch",
+      "name": "GMK Birch",
+      "by": "designed by Break",
+      "btn": "#2a424d",
+      "tag": "#efe3d6",
+      "tagB": "#8d7965",
+      "dot": "#2a424d",
+      "link": "#2a424d",
+      "glow": "#d7bda2",
+      "press": "#f4eee8",
+      "note": "Creamy alphas, woody modifiers, blue-green legends. Sampled from a vendor render.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#e3dad2"
+        },
+        {
+          "role": "Wood",
+          "hex": "#d7bda2"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#ac937b"
+        },
+        {
+          "role": "Walnut",
+          "hex": "#8d7965"
+        },
+        {
+          "role": "Legend",
+          "hex": "#2a424d"
+        }
+      ]
+    },
+    {
+      "id": "striker",
+      "short": "Striker",
+      "name": "GMK Striker",
+      "by": "designed by Zambumon",
+      "btn": "#1f3c66",
+      "tag": "#d6e0f0",
+      "tagB": "#395686",
+      "dot": "#395686",
+      "link": "#1f3c66",
+      "glow": "#7490bb",
+      "press": "#eef2f8",
+      "note": "Blues with white legends. Sampled from a Striker 2 vendor render.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#395686"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#1f3c66"
+        },
+        {
+          "role": "Deep",
+          "hex": "#0d2344"
+        },
+        {
+          "role": "Light",
+          "hex": "#7490bb"
+        },
+        {
+          "role": "Legend",
+          "hex": "#f4f4f4"
+        }
+      ]
+    },
+    {
+      "id": "modo",
+      "short": "Modo",
+      "name": "GMK Modern Dolch",
+      "by": "designed by Janglad & G Bur",
+      "btn": "#b55760",
+      "tag": "#d9e6e4",
+      "tagB": "#496b69",
+      "dot": "#b55760",
+      "link": "#496b69",
+      "glow": "#8ba8a5",
+      "press": "#f3f1f2",
+      "note": "Cool greys with red and teal accents. Sampled from vendor photos of Modo 2.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#bab0b4"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#797478"
+        },
+        {
+          "role": "Dark",
+          "hex": "#3a3a3e"
+        },
+        {
+          "role": "Red",
+          "hex": "#b55760"
+        },
+        {
+          "role": "Teal",
+          "hex": "#8ba8a5"
+        }
+      ]
+    },
+    {
+      "id": "muted",
+      "short": "Muted",
+      "name": "GMK Muted",
+      "by": "designed by jchan94",
+      "btn": "#676867",
+      "tag": "#e3e3e1",
+      "tagB": "#808180",
+      "dot": "#8fc9d1",
+      "link": "#4b4c4b",
+      "glow": "#d5d5d3",
+      "press": "#f2f2f1",
+      "note": "White and grey base sampled from a render; the cyan accent is approximated from the accent kit, not sampled.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#fefefe"
+        },
+        {
+          "role": "Light",
+          "hex": "#d5d5d3"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#a7a8a7"
+        },
+        {
+          "role": "Dark",
+          "hex": "#676867"
+        },
+        {
+          "role": "Cyan (approx.)",
+          "hex": "#8fc9d1"
+        }
+      ]
+    },
+    {
+      "id": "rainy",
+      "short": "Rainy Day",
+      "name": "GMK Rainy Day",
+      "by": "designed by Owl",
+      "btn": "#3a434b",
+      "tag": "#d7e6e7",
+      "tagB": "#5b5f61",
+      "dot": "#b7d0d1",
+      "link": "#3a434b",
+      "glow": "#b7d0d1",
+      "press": "#eef2f3",
+      "note": "Greys and charcoal with a pale teal accent. Sampled from a community photo.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#a0a5a7"
+        },
+        {
+          "role": "Mid",
+          "hex": "#5b5f61"
+        },
+        {
+          "role": "Modifier",
+          "hex": "#3a434b"
+        },
+        {
+          "role": "Dark",
+          "hex": "#272c31"
+        },
+        {
+          "role": "Accent",
+          "hex": "#b7d0d1"
+        }
+      ]
+    },
+    {
+      "id": "dandy",
+      "short": "Dandy",
+      "name": "GMK Dandy",
+      "by": "designed by Sourmk",
+      "btn": "#3d4e3a",
+      "tag": "#e3e9df",
+      "tagB": "#4a5a48",
+      "dot": "#7c8b7a",
+      "link": "#3d4e3a",
+      "glow": "#a9c2a4",
+      "press": "#f0f2ee",
+      "note": "Sage greens with cream. Sampled from a Dandy R2 vendor render; cream lightened for screen.",
+      "sw": [
+        {
+          "role": "Cream",
+          "hex": "#dcd8cc"
+        },
+        {
+          "role": "Light",
+          "hex": "#c5c2b9"
+        },
+        {
+          "role": "Sage",
+          "hex": "#7c8b7a"
+        },
+        {
+          "role": "Moss",
+          "hex": "#4a5a48"
+        },
+        {
+          "role": "Deep",
+          "hex": "#3d4e3a"
+        }
+      ]
+    }
+  ],
+  "navIcons": {
+    "catalog": "M4 3h14v10H4z M22 3h14v10H22z M4 15h14v10H4z M22 15h14v10H22z M7 6h8v4H7z",
+    "sheet": "M10 2h16l6 6v18H10z M26 2v6h6 M14 13h14 M14 17h14 M14 21h9",
+    "profile": "M2 24h36 M8 24 L11 9 Q20 13 29 9 L32 24 M20 9 V5",
+    "order": "M4 4h22v20H4z M8 9h14 M8 13h14 M8 17h8 M29 14h9 M34 10l4 4-4 4",
+    "cv": "M12 2h16v24H12z M20 7v10 M16 13l4 4 4-4 M16 21h8"
+  }
+}

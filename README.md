@@ -66,6 +66,23 @@ portfolio/
 
 Files and folders whose names start with `_` are ignored.
 
+## Catalog page (`/catalog/`)
+
+A second design of the site, in the style of an industrial supply catalog. It lives in `docs/catalog/` and reads the same Markdown files through `content/index.json`, so there is nothing extra to keep in sync. Preview it at http://localhost:8000/catalog/.
+
+- **Catalog numbers:** top-level projects are numbered `KP-001`, `KP-002`… in their `order`, and sub-projects `KP-002.1` and so on. Set `no: KP-010` to fix a number.
+- **Extra tags it uses** (all optional, and ignored by the main homepage):
+  ```
+  short: Minuteman FSAE                 # short name for breadcrumbs
+  point: One bullet point per line      # repeat for each bullet
+  photo: /images/x.jpg | Caption | Alt text   # one line per photo; the first is the card image
+  note: 62, 45, Balloon callouts key each tube   # a pin on the photo above: x %, y %, label
+  ```
+  Without `photo:` lines, the page uses the `image:` tag as its only photo.
+- **Placing pins:** open `/catalog/?annotate=1`, go to the project, choose **+ Annotate photo**, type the note and click the photo. **Copy notes** gives you `note:` lines to paste under that photo's `photo:` line. Pins you place are kept only in that browser until you paste them.
+- **Site-wide text** (profile, skills, footer, keycap colour sets): `docs/catalog/catalog.json`.
+- **Accent colours:** double-click the colour strip at the top right (or focus it and press Enter) to pick a keycap set. Each visitor's choice is remembered in their browser.
+
 ## Previewing locally
 
 ```
