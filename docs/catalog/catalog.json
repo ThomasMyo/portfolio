@@ -213,10 +213,6 @@
           "hex": "#fefefe"
         },
         {
-          "role": "Light",
-          "hex": "#d5d5d3"
-        },
-        {
           "role": "Modifier",
           "hex": "#a7a8a7"
         },
@@ -359,10 +355,6 @@
         {
           "role": "Navy",
           "hex": "#212136"
-        },
-        {
-          "role": "Deep",
-          "hex": "#0c0d1a"
         },
         {
           "role": "Periwinkle",
