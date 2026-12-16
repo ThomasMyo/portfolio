@@ -47,6 +47,8 @@ function Read-Project([string]$file) {
   $text = [IO.File]::ReadAllText($file, [Text.Encoding]::UTF8) -replace "^﻿", ''
   $meta = @{}
   $body = $text
+  $points = New-Object System.Collections.Generic.List[string]
+  $photos = New-Object System.Collections.Generic.List[object]
   $m = [regex]::Match($text, '^---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(\r?\n|$)', 'Singleline')
   if ($m.Success) {
     $body = $text.Substring($m.Length)
@@ -55,9 +57,33 @@ function Read-Project([string]$file) {
       if ($line -notmatch '^\s*([A-Za-z_][\w-]*)\s*:\s*(.*?)\s*$') { continue }
       $key = $Matches[1].ToLower()
       $raw = $Matches[2]
+      # Repeatable lines for the catalog page: point:, photo:, note: (a note belongs to the photo above it)
+      $plain = Remove-Quotes (($raw -replace '\s+#\s.*$', '').Trim())
+      if ($key -eq 'point') { if ($plain) { $points.Add($plain) }; continue }
+      if ($key -eq 'photo') {
+        $parts = @($plain -split '\s+\|\s+', 3)
+        $photos.Add([ordered]@{
+          src     = $parts[0].Trim()
+          caption = $(if ($parts.Count -gt 1) { $parts[1].Trim() } else { '' })
+          alt     = $(if ($parts.Count -gt 2) { $parts[2].Trim() } else { '' })
+          notes   = (New-Object System.Collections.Generic.List[object])
+        })
+        continue
+      }
+      if ($key -eq 'note') {
+        if ($photos.Count -eq 0) { $script:warnings.Add("$(Split-Path $file -Leaf): 'note:' needs a 'photo:' line above it."); continue }
+        if ($plain -match '^(-?[\d.]+)\s*,\s*(-?[\d.]+)\s*,\s*(.+)$') {
+          $photos[$photos.Count - 1].notes.Add([ordered]@{ x = [double]$Matches[1]; y = [double]$Matches[2]; label = $Matches[3].Trim() })
+        } else {
+          $script:warnings.Add("$(Split-Path $file -Leaf): 'note: $plain' should look like 'note: 40, 60, Label'.")
+        }
+        continue
+      }
       $meta[$key] = ConvertFrom-TagValue $raw
     }
   }
+  if ($points.Count) { $meta['points'] = $points.ToArray() }
+  if ($photos.Count) { $meta['photos'] = $photos.ToArray() }
   [pscustomobject]@{ Meta = $meta; HasBody = ($body.Trim().Length -gt 0) }
 }
 
@@ -110,6 +136,20 @@ function New-ProjectNode([string]$mdFile, [string]$defaultId, [string]$parentPat
   if ($meta['role'])    { $node.role = "$($meta['role'])" }
   if ($tools)           { $node.tools = @($tools) }
   if ($meta['outcome']) { $node.outcome = "$($meta['outcome'])" }
+  # Catalog page extras
+  if ($meta['no'])      { $node.no = "$($meta['no'])" }
+  if ($meta['short'])   { $node.short = "$($meta['short'])" }
+  if ($meta['points'])  { $node.points = @($meta['points']) }
+  if ($meta['photos']) {
+    $node.photos = @(foreach ($ph in $meta['photos']) {
+      [ordered]@{
+        src     = Resolve-ContentPath $ph.src $baseRel
+        caption = $ph.caption
+        alt     = $ph.alt
+        notes   = @($ph.notes.ToArray())
+      }
+    })
+  }
   $node.order = if ($null -ne $meta['order']) { [int]$meta['order'] } else { 1000 }
   if ($mdFile) { $node.file = Get-DocsRelative $mdFile }
   $node.hasBody = [bool]$p.HasBody

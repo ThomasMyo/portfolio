@@ -31,6 +31,11 @@ tools: [Matlab]
 # outcome: High 
 # order: 1                  # lower numbers appear first (default: alphabetical by title)
 # draft: true               # hide this project (and anything inside it) from the site
+# ── Catalog page (docs/catalog/) ──────────────────────────────
+# short:  short name for breadcrumbs.  point:  one bullet per line.
+# photo:  path | caption | alt text   (one line per photo; the first is the card image)
+# note:   x%, y%, label               (pins on the photo above; get x/y with ?annotate=1)
+short: Beam Visualizer
 ---
 
 
