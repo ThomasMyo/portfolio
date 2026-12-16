@@ -204,9 +204,9 @@
       "tagB": "#808180",
       "dot": "#8fc9d1",
       "link": "#4b4c4b",
-      "glow": "#d5d5d3",
+      "glow": "#b9acd8",
       "press": "#f2f2f1",
-      "note": "White and grey base sampled from a render; the cyan accent is approximated from the accent kit, not sampled.",
+      "note": "White and grey base sampled from a render; the cyan and lavender accents are approximated from the accent kit, not sampled.",
       "sw": [
         {
           "role": "Alpha",
@@ -227,6 +227,10 @@
         {
           "role": "Cyan (approx.)",
           "hex": "#8fc9d1"
+        },
+        {
+          "role": "Lavender (approx.)",
+          "hex": "#b9acd8"
         }
       ]
     },
@@ -299,6 +303,118 @@
         {
           "role": "Deep",
           "hex": "#3d4e3a"
+        }
+      ]
+    },
+    {
+      "id": "bingsu",
+      "short": "Bingsu",
+      "name": "GMK Bingsu",
+      "by": "designed by Rise",
+      "btn": "#643b44",
+      "tag": "#efe4e9",
+      "tagB": "#9b7385",
+      "dot": "#9b7385",
+      "link": "#643b44",
+      "glow": "#c9a3b4",
+      "press": "#f4eef1",
+      "note": "Dusty mauve alphas, dark plum modifiers and white accents. Sampled from a kit render of the original 2019 set (not R2).",
+      "sw": [
+        {
+          "role": "Mauve",
+          "hex": "#9b7385"
+        },
+        {
+          "role": "Plum",
+          "hex": "#62535c"
+        },
+        {
+          "role": "Dark",
+          "hex": "#4c4344"
+        },
+        {
+          "role": "Deep",
+          "hex": "#312424"
+        },
+        {
+          "role": "White",
+          "hex": "#f4f2f2"
+        }
+      ]
+    },
+    {
+      "id": "hallyu",
+      "short": "Hallyu",
+      "name": "GMK Hallyu",
+      "by": "designed by Bidulomachin",
+      "btn": "#212136",
+      "tag": "#fbedcf",
+      "tagB": "#c9952e",
+      "dot": "#ed8366",
+      "link": "#2f3a66",
+      "glow": "#ebc16a",
+      "press": "#eeeff4",
+      "note": "Navy caps with legends fading from periwinkle through red and coral to yellow, plus Hangul. Sampled from a kit render.",
+      "sw": [
+        {
+          "role": "Navy",
+          "hex": "#212136"
+        },
+        {
+          "role": "Deep",
+          "hex": "#0c0d1a"
+        },
+        {
+          "role": "Periwinkle",
+          "hex": "#778bb7"
+        },
+        {
+          "role": "Red",
+          "hex": "#d25a4f"
+        },
+        {
+          "role": "Coral",
+          "hex": "#ed8366"
+        },
+        {
+          "role": "Yellow",
+          "hex": "#ebc16a"
+        }
+      ]
+    },
+    {
+      "id": "tuzi",
+      "short": "Tuzi",
+      "name": "GMK Tuzi",
+      "by": "designed by SenseiJia",
+      "btn": "#3b3865",
+      "tag": "#e6e5f0",
+      "tagB": "#8b89b4",
+      "dot": "#83567c",
+      "link": "#3b3865",
+      "glow": "#a4a1ca",
+      "press": "#f1f0f6",
+      "note": "Pale lavender alphas, lavender modifiers, deep purple legends and a berry accent. Sampled from a vendor render.",
+      "sw": [
+        {
+          "role": "Alpha",
+          "hex": "#dbdbe5"
+        },
+        {
+          "role": "Light",
+          "hex": "#b5b3c3"
+        },
+        {
+          "role": "Lavender",
+          "hex": "#8b89b4"
+        },
+        {
+          "role": "Legend",
+          "hex": "#3b3865"
+        },
+        {
+          "role": "Berry",
+          "hex": "#83567c"
         }
       ]
     }
