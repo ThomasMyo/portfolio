@@ -1,5 +1,6 @@
 /* Drawing-set page.
-   Projects, views and balloon notes come from ../content/index.json, which
+   This is the site homepage (docs/index.html). Projects, views and balloon notes come from
+   content/index.json, which
    scripts/build-index.ps1 builds from the Markdown files in docs/content/projects
    (photo: and note: lines). Site-wide settings (revisions, profile, finishes,
    sheet formats) come from drawing-set.json in this folder. Routes:
@@ -18,7 +19,8 @@
   // Author tool: "Redline this view" only shows with ?annotate=1 in the URL.
   const ANNOTATE = new URLSearchParams(location.search).get('annotate') === '1';
 
-  const SITE = new URL('../', location.href);              // docs/
+  const HERE = new URL('./', document.currentScript.src);   // docs/drawing-set/
+  const SITE = new URL('../', HERE);                        // docs/
   const ROLES = ['mark', 'btn', 'mk', 'tag', 'tagB', 'dot', 'link', 'press'];
   const RAMP = ['#1a1a1a', '#4d4d4d', '#808080', '#b3b3b3', '#e6e6e6'];
   const FILTERS = ['All', 'Design', 'Personal', 'Code'];
@@ -249,7 +251,7 @@
       navKey('#/', ICON.index, 'Drawing register', ROOTS.length + ' sheets · click to open', r.view === 'index' || r.view === 'sheet') +
       navKey('#/profile', ICON.profile, 'Profile', 'skills · logotype', r.view === 'profile') +
       navKey('#/contact', ICON.contact, 'Contact', 'request for information', r.view === 'contact') +
-      navKey(CFG.cv, ICON.cv, 'CV', 'pdf ↗', false, 'target="_blank" rel="noopener"');
+      navKey(asset(CFG.cv), ICON.cv, 'CV', 'pdf ↗', false, 'target="_blank" rel="noopener"');
   }
 
   function titleInfo(r) {
@@ -675,13 +677,13 @@
     try {
       const [idx, cfg] = await Promise.all([
         fetch(asset('content/index.json'), { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('content/index.json: HTTP ' + r.status); return r.json(); }),
-        fetch('drawing-set.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('drawing-set.json: HTTP ' + r.status); return r.json(); })
+        fetch(new URL('drawing-set.json', HERE), { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('drawing-set.json: HTTP ' + r.status); return r.json(); })
       ]);
       CFG = cfg;
       prepare(idx.projects || []);
     } catch (err) {
       view.innerHTML = `<div class="error"><strong>Couldn't load the drawing set.</strong> ${esc(err.message)}.
-        If you opened this file directly, use the preview server instead: scripts/serve.ps1, then http://localhost:8000/drawing-set/</div>`;
+        If you opened this file directly, use the preview server instead: scripts/serve.ps1, then http://localhost:8000/</div>`;
       return;
     }
     const font = FONTS[TYPEFACE] || FONTS.plex;

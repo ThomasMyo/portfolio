@@ -83,12 +83,12 @@ A second design of the site, in the style of an industrial supply catalog. It li
 - **Site-wide text** (profile, skills, footer, keycap colour sets): `docs/catalog/catalog.json`.
 - **Accent colours:** hover the colour strip at the top right and click it twice (or focus it and press Enter) to pick a keycap set. Each visitor's choice is remembered in their browser.
 
-## Drawing-set page (`/drawing-set/`)
+## Homepage: drawing set
 
-A third design, laid out as a released engineering drawing package: zoned sheet border, title block, a drawing register of project sheets, detail sheets for sub-projects, and photo "views" with balloon callouts. It lives in `docs/drawing-set/` and reads the same Markdown files as the catalog page, including the `photo:` and `note:` lines (notes become numbered balloons and the parts list). Preview it at http://localhost:8000/drawing-set/.
+The homepage (`docs/index.html`) is laid out as a released engineering drawing package: zoned sheet border, title block, a drawing register of project sheets, detail sheets for sub-projects, and photo "views" with balloon callouts. Its script, styles and settings live in `docs/drawing-set/`; it reads the same Markdown files as the catalog page, including the `photo:` and `note:` lines (notes become numbered balloons and the parts list). Preview it at http://localhost:8000/. The earlier homepage is kept at `classic.html` (with `project.html` for its project pages), and old `/drawing-set/` links redirect to the homepage.
 
 - **Drawing numbers** are the same as the catalog's (`KP-002`, `KP-002.1` …). Sub-projects are detail sheets, opened from the tab row or at `#/sheet/fsae/1`.
-- **Placing balloons:** open `/drawing-set/?annotate=1`, choose **+ Redline this view**, type the note and click the view. **Copy redlines (for .md)** gives you `note:` lines to paste under that photo's `photo:` line.
+- **Placing balloons:** open `/?annotate=1`, choose **+ Redline this view**, type the note and click the view. **Copy redlines (for .md)** gives you `note:` lines to paste under that photo's `photo:` line.
 - **Site-wide text** (revisions shown in the header, profile, skills, general notes, finishes, sheet sizes): `docs/drawing-set/drawing-set.json`.
 - **Finish (colour set):** hover the QC strip under the name, or the FINISH field in the title block, and click it twice (or focus it and press Enter).
 - Logo style, typeface and ANSI/ISO sheet standard are constants at the top of `drawing-set.js`.

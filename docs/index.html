@@ -4,89 +4,50 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Khoi Pham — Mechanical Engineer</title>
-  <meta name="description" content="Portfolio of mechanical design, personal projects and code.">
-  <link rel="stylesheet" href="assets/theme.css">
-  <link rel="stylesheet" href="assets/style.css">
+  <meta name="description" content="Khoi Anh Pham, mechanical engineer: portfolio laid out as a released engineering drawing set.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="drawing-set/drawing-set.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top">KP<span>/</span>portfolio</a>
-      <nav>
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <div class="page">
+    <div class="sheet" id="sheet">
+      <div class="zones" id="zones" aria-hidden="true"></div>
+
+      <div class="frame">
+        <header class="head" id="head">
+          <div class="brand-col">
+            <a class="brand" href="#/" aria-label="Drawing register, home">
+              <span id="logo"></span>
+              <span class="names">
+                <span class="wordmark" id="wordmark">khoi pham</span>
+                <span class="mono muted subline" id="subline">mechanical engineer · umass amherst</span>
+              </span>
+            </a>
+            <button type="button" class="qc" id="qc" aria-expanded="false" aria-controls="picker"
+              title="Click twice to change the finish">
+              <span class="qcgrid" id="qcgrid"></span>
+              <span class="mono qclabel" id="qclabel">QC</span>
+            </button>
+          </div>
+          <button type="button" class="rev" id="rev"></button>
+        </header>
+
+        <div class="body">
+          <nav class="navkeys" id="navkeys" aria-label="Drawing set sections"></nav>
+          <div class="crumbs" id="crumbs"></div>
+          <main id="view" class="view"><p class="muted">Loading the drawing set…</p></main>
+          <section class="picker" id="picker" aria-label="Finish: colours from a GMK keycap set" hidden></section>
+        </div>
+
+        <footer class="tblock" id="tblock"></footer>
+      </div>
     </div>
-  </header>
+  </div>
 
-  <main id="top">
-    <section class="hero wrap">
-      <p class="eyebrow">Mechanical Engineer</p>
-      <h1><span>Engineered to be Functional,</span> <span>Designed to be Felt.</span></h1>
-      <p class="lede">
-        General engineering portfolio page of Khoi Anh Pham  spanning design, engineering, coding and analysis.  
-      </p>
-      <div class="hero-links">
-        <a class="btn" href="#work">View work</a>
-        <a class="btn ghost" href="assets/cv.pdf">Download CV</a>
-      </div>
-    </section>
-
-    <section id="work" class="wrap">
-      <div class="section-head">
-        <h2>Work</h2>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button class="active" aria-pressed="true" data-filter="all">All</button>
-          <button data-filter="design">Design</button>
-          <button data-filter="personal">Personal</button>
-          <button data-filter="code">Code</button>
-        </div>
-      </div>
-
-      <!-- Projects come from the Markdown files in content/projects (folders = nested projects). -->
-      <nav class="crumbs" id="work-crumbs" aria-label="Project folders" hidden></nav>
-      <div class="folder-intro" id="work-intro" hidden></div>
-      <div class="grid" id="work-grid" aria-live="polite"></div>
-    </section>
-
-    <section id="about" class="wrap about">
-      <h2>About</h2>
-      <div class="about-grid">
-        <div>
-          <p class="about-quote">
-            Mechanical Engineer with a touch of Software Engineering sprinkled with some Electrical Engineering.
-          </p>
-
-          <p>
-            I am currently a graduating senior in Honors Mechanical Engineering from the University of Massachusetts Amherst. I helped lead Minuteman FSAE's first car to its first competition as Chief Engineer and continue to serve with the team as a senior advisor. I'm passionate about all things that can help push my design and engineering skills forward, from doing CAD modelling on the side to writing low level code. As a result, I possess a "swiss army knife" understanding of engineering on both its tangible and intangible sides. 
-          </p>
-        </div>
-        <dl class="skills">
-          <dt>CAD / CAE</dt><dd>SolidWorks, Creo/Windchill, Fusion 360, Shapr3D, ANSYS FEA, KiCAD, Blender</dd>
-          <dt>Manufacturing</dt><dd>CNC mill &amp; lathe, manual/hydraulic bend brake, waterjet &amp; laser cutting, welding, 3D printing, manual &amp; automated assembly</dd>
-          <dt>Code / Analysis</dt><dd>MATLAB, Python, C++, NWA Quality Analyst</dd>
-          <dt>Tools</dt><dd>Microsoft Office, LaTeX</dd>
-        </dl>
-      </div>
-    </section>
-
-    <section id="contact" class="wrap contact">
-      <h2>Contact</h2>
-      <ul>
-        <li><a href="mailto:anhkhoi1511@gmail.com">anhkhoi1511@gmail.com</a></li>
-  
-        <li><a href="https://www.linkedin.com/in/khoipham0315" target="_blank" rel="noopener">LinkedIn</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="wrap site-footer">
-    <p>© <span id="year"></span> Khoi Pham</p>
-  </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="assets/content.js"></script>
-  <script src="assets/work.js"></script>
+  <!-- Markdown renderer for the write-ups (same version as the main site). -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="drawing-set/drawing-set.js"></script>
 </body>
 </html>

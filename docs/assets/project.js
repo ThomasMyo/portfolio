@@ -8,7 +8,7 @@
   function fail(message) {
     main.replaceChildren(el('h1', null, 'Project not found'), el('p', null, message));
     const a = el('a', 'btn', 'Back to all work');
-    a.href = 'index.html#work';
+    a.href = 'classic.html#work';
     main.appendChild(a);
   }
 
@@ -30,7 +30,7 @@
   const crumbs = el('nav', 'crumbs');
   crumbs.setAttribute('aria-label', 'Project folders');
   const home = el('a', null, 'All work');
-  home.href = 'index.html#work';
+  home.href = 'classic.html#work';
   crumbs.appendChild(home);
   trail.slice(0, -1).forEach(parent => {
     crumbs.appendChild(el('span', 'sep', '/'));

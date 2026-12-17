@@ -1,11 +1,11 @@
 {
-  "_note": "Site-wide settings for the drawing-set page. Projects, views and balloon notes come from the Markdown files through ../content/index.json (photo: and note: lines). GMK colours are screen approximations sampled from renders.",
+  "_note": "Site-wide settings for the drawing-set page. Projects, views and balloon notes come from the Markdown files through content/index.json (photo: and note: lines). GMK colours are screen approximations sampled from renders.",
   "name": "Khoi Anh Pham",
   "wordmark": "khoi pham",
   "subline": "mechanical engineer · umass amherst",
   "email": "anhkhoi1511@gmail.com",
   "linkedin": "https://www.linkedin.com/in/khoipham0315",
-  "cv": "../assets/cv.pdf",
+  "cv": "assets/cv.pdf",
   "drawnBy": "KHOI ANH PHAM",
   "school": [
     "HONORS MECH. ENG.",

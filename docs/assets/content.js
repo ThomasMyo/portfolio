@@ -34,7 +34,7 @@ window.Portfolio = (function () {
   }
 
   const pageHref = n => 'project.html?p=' + encodeURIComponent(n.path);
-  const folderHref = n => 'index.html#work/' + n.path;
+  const folderHref = n => 'classic.html#work/' + n.path;
 
   // Where a card goes: folders open in the Work grid, projects with a write-up open their page,
   // otherwise the external link (if any).
