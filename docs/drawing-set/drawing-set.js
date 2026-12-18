@@ -305,7 +305,7 @@
         <div><span class="lbl">DRAWN BY</span><b>${esc(CFG.drawnBy)}</b></div>
         <div><span class="lbl">ISSUED TO</span><a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a></div>
         <div><span class="lbl">SHEET</span><span class="mono-v">${esc(tb.sheet)}</span></div>
-        <div class="c-rev"><span class="lbl">REV</span><span>${esc(rev)}</span></div>
+        <div class="c-rev"><span class="lbl">REV (Last Worked)</span><span>${esc(rev)}</span></div>
         <div class="c-badge">${logoSvg(36, 24, 'badge', t.mark).replace('role="img" aria-label="KP monogram, Khoi Pham"', 'aria-hidden="true"')}<span>${CFG.school.map(esc).join('<br>')}</span></div>
         <div class="c-size"><span class="lbl">SIZE · SCALE</span><span class="mono-v" id="tb-size">${esc(st.fmt.label)} · 1:1</span></div>
         ${finishField()}
