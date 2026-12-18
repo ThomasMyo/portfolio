@@ -436,6 +436,79 @@
                          "order":  1000,
                          "file":  "content/projects/313 Beam Data.md",
                          "hasBody":  true
+                     },
+                     {
+                         "id":  "xlr-cord-reel",
+                         "path":  "xlr-cord-reel",
+                         "title":  "Spring-return XLR cord reel analysis",
+                         "category":  "code",
+                         "year":  2026,
+                         "summary":  "MATLAB model that sizes a cord reel and its spiral power spring from the cord length, then checks stress, fatigue and rotor dynamics",
+                         "image":  "images/xlr-reel-poster.png",
+                         "tools":  [
+                                       "MATLAB"
+                                   ],
+                         "outcome":  "Change one input (cord length) and the reel size, spring, stress and vibration checks all update",
+                         "short":  "XLR Cord Reel",
+                         "points":  [
+                                        "Turn-by-turn winding model of a 50 ft XLR cord: radius, inertia and hanging load at every turn, no interpolation.",
+                                        "Torque demand from hanging load, acceleration and cord pickup, at a 4 rad/s retraction speed (about 30 s, set by the HOQ).",
+                                        "Spiral power spring fitted to stay 10% above demand: 0.75 in × 0.95 mm × 14.1 m strip, 3.25 rev preload, 7.4 in case.",
+                                        "Static and Goodman fatigue checks, plus a Campbell diagram for torsional, lateral and tilt modes."
+                                    ],
+                         "photos":  [
+                                        {
+                                            "src":  "images/xlr-reel-poster.png",
+                                            "caption":  "Poster summary: spring torque against required torque",
+                                            "alt":  "Plot of spring torque and required torque over 17.4 reel revolutions, with reel size vs cord length and a spec card",
+                                            "notes":  [
+                                                          {
+                                                              "x":  45,
+                                                              "y":  62,
+                                                              "label":  "Spring torque falls linearly as the cord winds in"
+                                                          },
+                                                          {
+                                                              "x":  32,
+                                                              "y":  55,
+                                                              "label":  "Required torque: hanging cord + acceleration + pickup"
+                                                          },
+                                                          {
+                                                              "x":  63,
+                                                              "y":  81,
+                                                              "label":  "3.25 rev preload keeps 0.39 N·m when stowed"
+                                                          },
+                                                          {
+                                                              "x":  81,
+                                                              "y":  29,
+                                                              "label":  "50 ft of cord needs a 13.3 in reel"
+                                                          },
+                                                          {
+                                                              "x":  73,
+                                                              "y":  58,
+                                                              "label":  "Spring spec card"
+                                                          }
+                                                      ]
+                                        },
+                                        {
+                                            "src":  "images/xlr-reel-spring.png",
+                                            "caption":  "Proposed spiral power spring",
+                                            "alt":  "Six-panel figure of the spring design: torque fit, wind-up, stress, excess torque, coil layout and design variables",
+                                            "notes":  [
+
+                                                      ]
+                                        },
+                                        {
+                                            "src":  "images/xlr-reel-rotor.png",
+                                            "caption":  "Rotor dynamics and Campbell diagram",
+                                            "alt":  "Campbell diagram, mode bands, unbalance response and summary for the reel rotor",
+                                            "notes":  [
+
+                                                      ]
+                                        }
+                                    ],
+                         "order":  1000,
+                         "file":  "content/projects/XLR Cord Reel.md",
+                         "hasBody":  true
                      }
                  ]
 }
